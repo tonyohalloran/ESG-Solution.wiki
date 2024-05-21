@@ -8,11 +8,13 @@
 
 ## Decide Your Data Model
 ### Data Model
-A data model is prepared that defines the information needed. This is version managed by Gather.
+A data model is prepared that defines the information needed. This is version managed by [Gather](https://app.g360.io/signin).
+
+> Gather is a data supply management platform that allows a solution to define its data needs and publish these so that end consumers of the solution have both the spec and the tools available to provide the data. 
 
 ## Design and Build Your Report
 ### Report Design
-- **Data Model Request**: Developer can run a `get data model` request to Gather. This returns context information about the data.
+- **Data Model Request**: Developer can run a `get data model` request to Gather. This returns context information about the data model from gather.
 - **Data Request**: Developer can run a `get data` request to Gather. This returns the data.
 - **SQL Queries**: Key business questions are transformed into SQL queries that can run against the data model.
 - **Query Results**: Developer can run a `get result` request via Gather. This returns the result of the query.
