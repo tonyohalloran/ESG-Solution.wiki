@@ -33,12 +33,12 @@ Prompt Attribution is achieved by instructing the AI to log all answers it used 
 Developer can run a `Create Attribution Log` g360 SDK library call. This call creates the following attribution log entry for the prompt:
 
 #### Attribution Log
-**SDK Inputs**
+**Inputs**
 - **User Prompt**: Details of prompt or link to prompt
 - **System Prompt**: Link to Solution App version or AI Prompt file setup
 - **Question**: List of questions/functions used in the prompt
 
-**SDK Populated**
+**Returned**
 - **Data Model Version**: The version of the data model live in Gather360. ID for all dataset entities. 
     > `get workspace ID`. @ahurley we don't currently have this.
 - **Supply Status**: Data model supply status. `get supply status` returns supply status and details of any overdue requests.
